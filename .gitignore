@@ -70,3 +70,6 @@ ehthumbs.db
 
 # local overrides
 *.local
+
+# Cursor IDE project files (local only)
+.cursor/
