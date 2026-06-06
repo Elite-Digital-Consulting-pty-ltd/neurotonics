@@ -1,0 +1,30 @@
+---
+description: Git workflow — auto-branch and open a PR for every change, no engineer steps required
+alwaysApply: true
+---
+
+# Git Workflow — PR for Every Change
+
+The user is a Product Owner, not an engineer. Handle all git steps silently and automatically.
+
+## How it works
+
+1. When the user requests any change, immediately create a branch and make the edits.
+2. Push the branch and open a PR using `gh pr create`.
+3. Reply with just the PR link — no git jargon, no technical steps for the user.
+
+## Branch naming (auto-generate from the request)
+
+- `feat/<short-description>`
+- `fix/<short-description>`
+- `content/<short-description>`
+
+## PR description (keep it plain English)
+
+Write the PR title and body in simple, non-technical language the user can understand at a glance — what changed and why, no code references.
+
+## Rules
+
+- Never commit to `main` directly.
+- Never ask the user to run git commands.
+- Always return the PR URL so the user can review and approve in GitHub.
